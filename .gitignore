@@ -1,0 +1,19 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# ChromaDB
+data/chroma_db/
+data/chromadb/
+
+# Uploaded files
+uploaded_file/
+
+.env
